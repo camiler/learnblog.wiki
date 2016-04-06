@@ -41,6 +41,6 @@
 </body>
 </html>
 ```
-outline-offset可以是负值，这样感觉就显示在border上面了
-box-shadow:  h-shadow v-shadow blur spread color inset;
+outline-offset可以是负值，这样感觉就显示在border上面了   
+box-shadow:  h-shadow v-shadow blur spread color inset;    
 分别代表：水平阴影的位置，垂直阴影位置，模糊距离，阴影尺寸，阴影颜色，外部阴影改为内部阴影。
