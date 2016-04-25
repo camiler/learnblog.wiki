@@ -13,7 +13,7 @@
 3. 不要在没有.length  或者 [i] 直接使用arguments
 4. 严格的  fn.apply(y,arguments)是ok的，其他的比如  .slice  Function#apply 是特别用法
 5. 需要注意的是 向函数中添加属性（比如 fn.$inject = ...）以及绑定函数（比如 Function#bind的结果）会生成隐形的类，因此当使用apply时是不安全的。   
-代码：[arguments安全使用](https://jsbin.com/lusiya/27)   
+代码：[arguments安全使用](https://jsbin.com/lusiya/27/edit?html,console)   
 
 ##例子   
 用setTimeout模拟setInterval
