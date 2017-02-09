@@ -1,4 +1,3 @@
-#js小知识
 ### (function(){}());和(function(){})(); 的写法区别
 在《你不知道的JS（一）》中有提到这两种写法，其实没有什么区别，随自己喜好。
 
@@ -26,7 +25,7 @@ typeof new String('123') && !!new String('123')
 参考[stackoverflow的答案](http://stackoverflow.com/questions/30010996/difference-between-object-prototype-tostring-callarrayobj-and-arrayobj-tostrin) 
 
 ![]
-(https://github.com/camiler/underscore-learn/blob/master/imgs/tostring.png?raw=true)
+(https://github.com/camiler/learnblog/blob/master/imgs/tostring.png?raw=true)
 
 -----------
 ### for-in, for, for-of   
