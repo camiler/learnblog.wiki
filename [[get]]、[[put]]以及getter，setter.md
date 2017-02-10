@@ -47,3 +47,4 @@ console.log(obj.x); //10  上面虽然进行了[[put]]操作，但是[[get]]时�
   console.log(obj.y); //非严格模式：'y'，上一句[[put]]被忽略了
 })(obj);
 ```
+上面代码运行结果查看[jsbin](https://jsbin.com/xamekuzito/5/edit?html,js,output)
