@@ -25,3 +25,18 @@
           setTimeout(arguments.callee, 1000);
      }, 1000);
 ```
+arguments.callee已经逐渐废弃，我们换一种方式实现，并且添加了限制(显示到10)：
+```
+var i = 1;
+var timerOut = setTimeout(function timer(){
+  console.log(i);
+  var inner = setTimeout(timer, 1000);
+  if(i < 10) {
+    i++;
+  }else{
+    clearTimeout(timerOut);
+    clearTimeout(inner);
+  }
+},1000)
+```
+通过具名函数实现自我调用，同时达到限制时清除两个定时器。清除的顺序对结果没有影响。
