@@ -32,7 +32,7 @@ Object.defineProperty(obj, 'x', {
   }
 })
 console.log(obj.x); //10
-obj.x = 2; // [[put]]操作规则：1、首先判断是否定义了setter，如果有就调用setter（注意这里不能同时定义可访问属性（setter、getter）和writable: false,因为setter,getter表示可读写，而又规定writable: false明显冲突）
+obj.x = 2; // 参考[[put]]操作规则1
 console.log(obj.x); //10  上面虽然进行了[[put]]操作，但是[[get]]时返回的是b*2, 只和b有关。
 
 (function(obj){
