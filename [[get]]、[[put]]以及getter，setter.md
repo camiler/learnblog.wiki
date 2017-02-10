@@ -1,8 +1,8 @@
 ### Getter和Setter
 js对象中的**属性存取（access）**描述符，如果某个对象的属性定义了存取描述符，value 和 writable会被忽略(也就是说，如果你同时定义value&&(getter||setter)，或者是(getter||setter)&&writable将会报错或者忽略)，JavaScript 只会考虑 Getter, Setter, configurable, 和 enumerable。
-### [[get]]机制   
+### `[[get]]`机制   
 JavaScript 内置的 [[Get]] 操作首先根据属性名称检查对象本身是否有该属性，如果这时候找到了，那么就返回它的值；如果没找到，那么会通过该对象的 Prototype 链继续向上查找，直到顶层的 Object.prototype.
-### [[put]]机制
+### `[[put]]`机制
 1. 该属性是否已经定义了 Setter，如果已经定义了，那么调用它；
 2. 该属性的属性描述符 (Property Descriptor)是否定义了 writable: false，如果是，那么赋值操作被忽略，如果是 strict mode，那么会抛出TypeError 异常；   
 3. 如果没有上述情况，那么给已存在的属性赋值。
