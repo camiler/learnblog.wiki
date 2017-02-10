@@ -5,7 +5,7 @@ JavaScript 内置的 [[Get]] 操作首先根据属性名称检查对象本身是
 ### `[[put]]`机制
 1. 该属性是否已经定义了 Setter，如果已经定义了，那么调用它；
 2. 该属性的属性描述符 (Property Descriptor)是否定义了 writable: false，如果是，那么赋值操作被忽略，如果是 strict mode，那么会抛出TypeError 异常；   
-3. 如果没有上述情况，那么给已存在的属性赋值。
+3. 如果没有上述情况，那么给已存在的属性赋值。   
 ### 代码说明
 ```
 var obj = {
